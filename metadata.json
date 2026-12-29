@@ -1,0 +1,6 @@
+{
+  "name": "SmartCalc Pro",
+  "description": "Precision basic and scientific calculator with persistent history, real-time performance telemetry, offline PWA support, and dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
